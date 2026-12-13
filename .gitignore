@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Builds & Temp Files
+dist/
+build/
+uploads/
+
+# Logs & System Files
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
