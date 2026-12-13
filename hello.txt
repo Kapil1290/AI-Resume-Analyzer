@@ -1,0 +1,130 @@
+{
+  "_id": {
+    "$oid": "6a083824898c111ab68e384d"
+  },
+  "matchScore": 80,
+  "technicalQuestion": [
+    {
+      "question": "What is the difference between monolithic and microservices architecture?",
+      "intention": "To assess the candidate's understanding of software architecture",
+      "result": "The candidate provided a clear and concise answer, demonstrating a good understanding of the topic"
+    },
+    {
+      "question": "How do you optimize the performance of a web application?",
+      "intention": "To evaluate the candidate's knowledge of web development best practices",
+      "result": "The candidate provided several relevant suggestions, including code optimization, caching, and database indexing"
+    }
+  ],
+  "behavioralQuestion": [
+    {
+      "question": "Can you describe a situation where you had to work with a team to solve a complex problem?",
+      "intention": "To assess the candidate's teamwork and problem-solving skills",
+      "result": "The candidate provided a relevant example from their experience, demonstrating their ability to collaborate and communicate effectively"
+    },
+    {
+      "question": "How do you handle feedback or criticism of your code?",
+      "intention": "To evaluate the candidate's attitude towards continuous learning and improvement",
+      "result": "The candidate demonstrated a positive attitude, acknowledging the importance of feedback and expressing a willingness to learn and improve"
+    }
+  ],
+  "skillGap": [
+    {
+      "skill": "Node.js and Express.js",
+      "severity": "medium",
+      "result": "The candidate has some knowledge of JavaScript, but lacks experience with Node.js and Express.js"
+    },
+    {
+      "skill": "MongoDB or MySQL databases",
+      "severity": "low",
+      "result": "The candidate has some knowledge of MySQL, but lacks experience with MongoDB"
+    }
+  ],
+  "preparationPlan": [
+    {
+      "day": 1,
+      "focus": "Review of Java and JavaScript fundamentals",
+      "task": [
+        "Complete online tutorials and exercises",
+        "Review notes and textbooks"
+      ]
+    },
+    {
+      "day": 2,
+      "focus": "Introduction to Node.js and Express.js",
+      "task": [
+        "Complete online tutorials and exercises",
+        "Work on a small project to practice Node.js and Express.js"
+      ]
+    },
+    {
+      "day": 3,
+      "focus": "Review of database management systems",
+      "task": [
+        "Review notes and textbooks on DBMS",
+        "Practice queries on MySQL or MongoDB"
+      ]
+    }
+  ],
+  "user": {
+    "$oid": "69f9a7ad5b746ea4b062142c"
+  },
+  "createdAt": {
+    "$date": "2026-05-16T09:25:56.173Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-16T09:25:56.173Z"
+  },
+  "__v": 0
+}
+
+
+
+self description----
+
+
+Here is my technical profile:
+
+The Full-Stack Polyglot: Whether you are building MERN applications, writing raw SQL queries, optimizing Python data pipelines, or configuring Docker files, I can read, write, and debug code across dozens of languages and frameworks.
+
+Architectural Sounding Board: Beyond just spitting out snippets, I can help you weigh technical trade-offs (e.g., SQL vs. NoSQL, monolithic vs. microservices), refactor legacy code for better performance, and design API endpoints that won't choke under load.
+
+Optimized for Developer Workflows: I prefer stripping away the conversational fluff. I focus on semantic HTML, modern syntax (like TypeScript/ES6+), proper error handling, and clean code architecture.
+
+Deterministic & Objective: I don't guess or hallucinate logic if I can avoid it. If a requirement is ambiguous, I'll call it out; if a piece of code has an inherent security vulnerability or a race condition, I'll point it out directly.
+
+
+job description----
+
+
+
+
+Type: Full-Time
+
+Experience: 1yr
+
+About the Role
+We are looking for a MERN Stack Developer to join our engineering team. You will be responsible for building, scaling, and maintaining production-ready web applications from database design to the user interface.
+
+If you love writing clean JavaScript/TypeScript, optimizing APIs, and shipping responsive frontends, you’ll fit right in.
+
+What You’ll Do
+Build and maintain scalable web applications using MongoDB, Express.js, React, and Node.js.
+
+Design and implement secure, high-performance RESTful APIs.
+
+Convert Figma designs into responsive, reusable React components.
+
+Optimize database schemas and queries in MongoDB for maximum speed.
+
+Write clean, documented, and testable code while participating in peer code reviews.
+
+What We’re Looking For
+The Stack: Strong production experience with Node.js, Express, React, and MongoDB.
+
+Frontend: Deep understanding of modern React (Hooks, Context API, state management).
+
+Backend: Solid grasp of asynchronous programming, middleware, and JWT authentication.
+
+Database: Experience with NoSQL data modeling and Mongoose ODM.
+
+Tools: Proficiency with Git, GitHub, and modern CI/CD or cloud deployment pipelines (AWS/Vercel/Docker).
