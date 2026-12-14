@@ -10,6 +10,6 @@ app.listen(3000, (req, res)=>{
 
 app.get('/', (req,res)=>{
     res.status(200).json({
-        message: "Hello from port 3000"
+        message: "Hello from port"
     })
 })
