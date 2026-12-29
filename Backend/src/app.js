@@ -9,9 +9,9 @@ app.use(express.json());
 app.use(cookieParser());
 app.use(cors({
     origin: [
-        "http://localhost:8080",
+        "https://my-frontend-latest-7c4o.onrender.com",
         "http://localhost:5173",
-        "https://my-frontend-latest-7c4o.onrender.com"
+        "http://localhost:8080"
     ],
     credentials:true
 }));
