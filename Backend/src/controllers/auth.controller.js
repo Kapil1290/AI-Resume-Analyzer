@@ -94,7 +94,12 @@ async function userLogin(req, res){
         expiresIn:"1d"
     })
     
-    res.cookie("token", token, tokenCookieOptions)
+    res.cookie("token", token, {
+  httpOnly: true,
+  secure: true,      // Required for HTTPS on Render
+  sameSite: "none",  // Required because frontend & backend are on different .onrender.com URLs
+  maxAge: 7 * 24 * 60 * 60 * 1000, // 7 days
+});
     return res.status(200).json({
         message:"User logged in successfully",
         user:{

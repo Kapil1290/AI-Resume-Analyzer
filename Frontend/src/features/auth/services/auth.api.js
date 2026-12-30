@@ -8,6 +8,9 @@ const api = axios.create({
     withCredentials:true
 })
 
+// import api from "../api"; // Adjust path to your api file
+// api.post("/api/interview/", formData);
+
 export async function register({ username, email, password }) {
 
     try {
