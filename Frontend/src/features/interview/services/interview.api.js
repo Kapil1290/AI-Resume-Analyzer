@@ -1,6 +1,8 @@
 import axios from 'axios'
 const api = axios.create({
-    baseURL: 'https://my-backend-latest-2.onrender.com',
+    baseURL: import.meta.env.DEV
+        ? 'http://localhost:3000'
+        : 'https://my-backend-latest-2.onrender.com',
     withCredentials: true
 })
 
