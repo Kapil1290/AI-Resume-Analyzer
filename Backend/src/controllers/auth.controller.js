@@ -3,6 +3,12 @@ const blacklistModel = require('../models/blacklist.model')
 const jwt = require('jsonwebtoken')
 const bcrypt = require('bcryptjs')
 
+const tokenCookieOptions = {
+    httpOnly: true,
+    secure: process.env.NODE_ENV === 'production',
+    sameSite: process.env.NODE_ENV === 'production' ? 'none' : 'lax'
+}
+
 /**
  * @name POST api/auth/register 
  * @description to register the user with certain details
@@ -42,7 +48,7 @@ async function userRegister(req, res){
         expiresIn:"1d"
     })
 
-    res.cookie("token", token)
+    res.cookie("token", token, tokenCookieOptions)
 
     res.status(200).json({
         message:"User successfully registered",
@@ -87,8 +93,8 @@ async function userLogin(req, res){
     }, process.env.JWT_SECRET, {
         expiresIn:"1d"
     })
-    // console.log(token);
-    res.cookie("token", token)
+    
+    res.cookie("token", token, tokenCookieOptions)
     return res.status(200).json({
         message:"User logged in successfully",
         user:{
@@ -120,7 +126,7 @@ async function userLogout(req, res){
         })
     }
 
-    res.clearCookie("token")
+    res.clearCookie("token", tokenCookieOptions)
 
     return res.status(200).json({
         message:"User logged out successfully"
